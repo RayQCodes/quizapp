@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topics</title>
+    <link rel="stylesheet" href="general.css">
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <span class="logo">Quiz Tech AI</span>
+        </nav>
+
+        <div class="card">
+            <p class="section-label">Select a Topic</p>
+    <div class="topic-grid" style="grid-template-columns: 1fr 1fr 1fr;">
+    <button class="topic-btn" onclick="selectTopic('AWS Security')">AWS Security</button>
+    <button class="topic-btn" onclick="selectTopic('Networking')">Networking</button>
+    <button class="topic-btn" onclick="selectTopic('IAM')">IAM</button>
+    <button class="topic-btn" onclick="selectTopic('S3')">S3</button>
+    <button class="topic-btn" onclick="selectTopic('EC2')">EC2</button>
+    <button class="topic-btn" onclick="selectTopic('Cybersecurity')">Cybersecurity</button>
+    <button class="topic-btn" onclick="selectTopic('Valorant General')">Valorant General</button>
+    <button class="topic-btn" onclick="selectTopic('Valorant Attack')">Valorant Attack</button>
+    <button class="topic-btn" onclick="selectTopic('Valorant Defense')">Valorant Defense</button>
+</div>
+        </div>
+    </div>
+
+    <script>
+        function selectTopic(topic) {
+            localStorage.setItem("topic", topic);
+            window.location.href = "Lessonspage.html";
+        }
+    </script>
+</body>
+</html>
